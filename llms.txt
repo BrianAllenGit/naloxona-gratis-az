@@ -1,0 +1,24 @@
+# Naloxona gratis · Arizona (Free naloxone)
+
+> A free, ad-free, zero-tracking one-page guide in Spanish and English: where to get naloxone (Narcan) free or without a prescription in Arizona. It links the City of Phoenix free kits (all 17 Phoenix public libraries and other City sites), Sonoran Prevention Works' free Naloxone by Mail program, and the ADHS standing order that lets any pharmacist dispense naloxone. It quotes the Arizona Good Samaritan statute and the civil-liability statute. It is general information, not medical or legal advice. Checked on 2026-12-06.
+
+## What it is
+- ADHS: naloxone can reverse an opioid overdose; it can be bought at a pharmacy or picked up free at sites across Arizona; the ADHS standing order lets pharmacists dispense it to any individual (quoted from azdhs.gov).
+- City of Phoenix: free kits at all 17 Phoenix Public Library locations and many other City sites, "no questions asked" (quoted).
+- Sonoran Prevention Works: Naloxone by Mail for Arizona residents who do not live where SPW outreach sites run (quoted).
+- A.R.S. 13-3423 (Good Samaritan, quoted; the page says it is repealed 7/1/28) and A.R.S. 36-2267 (civil liability for good-faith administration, quoted).
+- Not on the page on purpose: how to give a dose (no readable official source found), the SPW map (down for review on the check date), naloxoneaz.com and saclaz.org (blocked automated reading), any prices.
+
+## Key links
+- Page: https://camino.earth/naloxona-gratis-az/
+- English view: https://camino.earth/naloxona-gratis-az/?lang=en
+
+## Sources
+- https://www.azdhs.gov/opioid/naloxone/index.php
+- https://www.azdhs.gov/documents/prevention/womens-childrens-health/injury-prevention/opioid-prevention/faq/naloxone-faq.pdf
+- https://www.phoenix.gov/administration/departments/health/substance-use-help/narcan-kits.html
+- https://www.phoenixpubliclibrary.org/locations
+- https://spwaz.org/get-supplies/
+- https://spwaz.org/spw-en-espanol/
+- https://www.azleg.gov/ars/13/03423.htm
+- https://www.azleg.gov/ars/36/02267.htm
